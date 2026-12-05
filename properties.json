@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T08:00:05.721742+00:00",
-  "total": 1097,
+  "generated": "2026-12-05T08:00:05.457001+00:00",
+  "total": 1098,
   "properties": [
     {
       "ref_id": "1163823",
@@ -483,11 +483,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 500.0
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 500.0
@@ -953,7 +948,7 @@
         },
         {
           "checkin": "2027-07-24",
-          "checkout": "2027-08-07",
+          "checkout": "2027-07-31",
           "status": "Available",
           "avg_rate": 4950.0
         },
@@ -1474,12 +1469,12 @@
         }
       ],
       "amenities": [
-        "2 Double Bed(s)",
-        "2 Single Bed(s)",
-        "Coffee Maker",
         "Television",
         "1 TVs",
         "Cable TV",
+        "Coffee Maker",
+        "2 Single Bed(s)",
+        "2 Double Bed(s)",
         "BBQ Gas",
         "No Pets Accepted",
         "Wireless Lan",
@@ -2088,11 +2083,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 142.85
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -2946,11 +2936,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 571.42
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 571.42
@@ -3507,11 +3492,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 157.14
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 157.14
@@ -3836,11 +3816,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 157.14
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -4329,9 +4304,9 @@
       "availability": [
         {
           "checkin": "2027-04-17",
-          "checkout": "2027-06-12",
+          "checkout": "2027-06-05",
           "status": "Available",
-          "avg_rate": 1390.0
+          "avg_rate": 1304.28
         },
         {
           "checkin": "2027-07-03",
@@ -4492,13 +4467,13 @@
         }
       ],
       "amenities": [
+        "3 Queen Bed(s)",
+        "2 Single Bed(s)",
+        "Coffee Maker",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "Cable TV",
-        "Coffee Maker",
-        "2 Single Bed(s)",
-        "3 Queen Bed(s)",
         "No Pets Accepted",
         "Wireless Lan",
         "Keurig",
@@ -4673,11 +4648,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 278.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -5425,11 +5395,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 192.85
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 192.85
@@ -5917,11 +5882,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 471.42
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 471.42
@@ -6254,11 +6214,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 464.28
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -6810,11 +6765,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 192.85
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -7444,11 +7394,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 228.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -8697,11 +8642,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 135.71
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 135.71
@@ -9839,11 +9779,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 71.42
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 71.42
@@ -10160,11 +10095,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 142.85
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 142.85
@@ -10223,39 +10153,39 @@
         },
         {
           "checkin": "2027-03-27",
+          "checkout": "2027-04-17",
+          "status": "Available",
+          "avg_rate": 2428.33
+        },
+        {
+          "checkin": "2027-04-24",
           "checkout": "2027-05-01",
           "status": "Available",
-          "avg_rate": 2360.0
+          "avg_rate": 2850.0
         },
         {
           "checkin": "2027-05-08",
           "checkout": "2027-05-22",
           "status": "Available",
-          "avg_rate": 2942.5
+          "avg_rate": 3337.5
         },
         {
           "checkin": "2027-06-05",
-          "checkout": "2027-06-19",
+          "checkout": "2027-06-12",
           "status": "Available",
-          "avg_rate": 6800.0
+          "avg_rate": 6300.0
         },
         {
           "checkin": "2027-06-26",
           "checkout": "2027-07-10",
           "status": "Available",
-          "avg_rate": 9450.0
+          "avg_rate": 9495.0
         },
         {
           "checkin": "2027-08-21",
           "checkout": "2027-08-28",
           "status": "Available",
           "avg_rate": 8900.0
-        },
-        {
-          "checkin": "2027-09-03",
-          "checkout": "2027-09-04",
-          "status": "Available",
-          "avg_rate": 7800.0
         },
         {
           "checkin": "2027-09-18",
@@ -10265,11 +10195,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 221.42
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -10281,6 +10206,21 @@
           "rate": 221.42
         },
         {
+          "checkin": "2026-12-19",
+          "checkout": "2026-12-26",
+          "rate": 271.42
+        },
+        {
+          "checkin": "2026-12-26",
+          "checkout": "2027-01-02",
+          "rate": 300.0
+        },
+        {
+          "checkin": "2027-01-02",
+          "checkout": "2027-01-09",
+          "rate": 157.14
+        },
+        {
           "checkin": "2027-03-27",
           "checkout": "2027-04-03",
           "rate": 328.57
@@ -10288,12 +10228,12 @@
         {
           "checkin": "2027-04-03",
           "checkout": "2027-04-10",
-          "rate": 328.57
+          "rate": 342.85
         },
         {
           "checkin": "2027-04-10",
           "checkout": "2027-04-17",
-          "rate": 328.57
+          "rate": 369.28
         },
         {
           "checkin": "2027-04-17",
@@ -10303,7 +10243,7 @@
         {
           "checkin": "2027-04-24",
           "checkout": "2027-05-01",
-          "rate": 357.14
+          "rate": 407.14
         },
         {
           "checkin": "2027-05-01",
@@ -10313,12 +10253,12 @@
         {
           "checkin": "2027-05-08",
           "checkout": "2027-05-15",
-          "rate": 397.85
+          "rate": 442.85
         },
         {
           "checkin": "2027-05-15",
           "checkout": "2027-05-22",
-          "rate": 442.85
+          "rate": 510.71
         },
         {
           "checkin": "2027-05-22",
@@ -10333,7 +10273,7 @@
         {
           "checkin": "2027-06-05",
           "checkout": "2027-06-12",
-          "rate": 885.71
+          "rate": 900.0
         },
         {
           "checkin": "2027-06-12",
@@ -10348,7 +10288,7 @@
         {
           "checkin": "2027-07-03",
           "checkout": "2027-07-10",
-          "rate": 1414.28
+          "rate": 1427.14
         },
         {
           "checkin": "2027-07-31",
@@ -12011,13 +11951,13 @@
         }
       ],
       "amenities": [
-        "2 Queen Bed(s)",
-        "1 Double Bed(s)",
-        "2 Single Bed(s)",
-        "1 Trundle(s)",
-        "1 Pyramid Bed(s)",
         "Television",
         "4 TVs",
+        "1 Pyramid Bed(s)",
+        "1 Trundle(s)",
+        "2 Single Bed(s)",
+        "1 Double Bed(s)",
+        "2 Queen Bed(s)",
         "BBQ Gas",
         "Pets Considered",
         "Keurig"
@@ -12981,11 +12921,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 114.28
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 114.28
@@ -13935,15 +13870,15 @@
         }
       ],
       "amenities": [
-        "1 Queen Bed(s)",
-        "1 Double Bed(s)",
-        "2 Single Bed(s)",
-        "Coffee Maker",
         "Parking",
         "3 Parking Spaces",
         "Television",
         "2 TVs",
         "Cable TV",
+        "Coffee Maker",
+        "2 Single Bed(s)",
+        "1 Double Bed(s)",
+        "1 Queen Bed(s)",
         "No Pets Accepted",
         "Wireless Lan",
         "Keurig"
@@ -14230,15 +14165,15 @@
         }
       ],
       "amenities": [
-        "1 King Bed(s)",
-        "1 Queen Bed(s)",
-        "1 Double Bed(s)",
-        "1 Futon(s)",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "2 TVs",
         "Cable TV",
+        "1 Futon(s)",
+        "1 Double Bed(s)",
+        "1 Queen Bed(s)",
+        "1 King Bed(s)",
         "BBQ Electric",
         "No Pets Accepted",
         "High Speed Internet",
@@ -14404,11 +14339,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 142.85
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -14608,11 +14538,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 107.14
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -15241,11 +15166,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 264.28
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 264.28
@@ -15589,11 +15509,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 342.85
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -15941,11 +15856,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 350.0
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 350.0
@@ -16263,11 +16173,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 171.42
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -16673,11 +16578,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -17456,11 +17356,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 214.28
@@ -17776,11 +17671,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 300.0
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -19828,11 +19718,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 557.14
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -22122,11 +22007,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 103.57
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 103.57
@@ -22698,11 +22578,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 107.14
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 107.14
@@ -23020,11 +22895,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 192.85
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -24359,11 +24229,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 585.71
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 585.71
@@ -25608,11 +25473,6 @@
       "sleeps": "10",
       "availability": [],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 157.14
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -27555,10 +27415,10 @@
         "2 Parking Spaces",
         "Television",
         "3 TVs",
-        "Cable TV",
-        "No Pets Accepted",
         "Wireless Lan",
-        "Keurig"
+        "Keurig",
+        "Cable TV",
+        "No Pets Accepted"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1168/1168250.0.jpg"
     },
@@ -27721,8 +27581,6 @@
         }
       ],
       "amenities": [
-        "1 King Bed(s)",
-        "2 Queen Bed(s)",
         "3 Single Bed(s)",
         "1 Bunk(s)",
         "1 Trundle(s)",
@@ -27736,7 +27594,9 @@
         "BBQ Gas",
         "No Pets Accepted",
         "Wireless Lan",
-        "Keurig"
+        "Keurig",
+        "1 King Bed(s)",
+        "2 Queen Bed(s)"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1168/1168061.0.jpg"
     },
@@ -27883,15 +27743,15 @@
         "2 Parking Spaces",
         "Television",
         "3 TVs",
+        "1# of Smart TVs",
+        "Free WiFi",
+        "Smart TV",
         "Cable TV",
         "BBQ Gas",
         "No Pets Accepted",
         "Wireless Lan",
         "Keurig",
-        "TV Streaming Device",
-        "Smart TV",
-        "1# of Smart TVs",
-        "Free WiFi"
+        "TV Streaming Device"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1162/1162149.0.jpg"
     },
@@ -27945,11 +27805,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 142.14
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -28167,21 +28022,21 @@
         }
       ],
       "amenities": [
-        "1 King Bed(s)",
-        "1 Queen Bed(s)",
-        "1 Double Bed(s)",
-        "4 Single Bed(s)",
-        "2 Bunk(s)",
         "Coffee Maker",
-        "Parking",
         "1 Parking Spaces",
         "Television",
         "3 TVs",
         "Cable TV",
-        "Pets Accepted",
         "Wireless Lan",
+        "Parking",
+        "Pets Accepted",
         "Keurig",
-        "Cable TV (Expanded)"
+        "Cable TV (Expanded)",
+        "1 Queen Bed(s)",
+        "1 Double Bed(s)",
+        "4 Single Bed(s)",
+        "2 Bunk(s)",
+        "1 King Bed(s)"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1165/1165586.0.jpg"
     },
@@ -28223,11 +28078,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 957.14
-        },
         {
           "checkin": "2027-04-24",
           "checkout": "2027-05-01",
@@ -28365,14 +28215,6 @@
         }
       ],
       "amenities": [
-        "1 King Bed(s)",
-        "2 Queen Bed(s)",
-        "3 Single Bed(s)",
-        "1 Sofa Bed(s)-Single",
-        "1 Sofa Bed(s)-Double",
-        "1 Trundle(s)",
-        "1 Day Bed(s)",
-        "Coffee Maker",
         "Garage",
         "2 Car Garage",
         "Parking",
@@ -28383,7 +28225,15 @@
         "No Pets Accepted",
         "High Speed Internet",
         "Wireless Lan",
-        "Keurig"
+        "Keurig",
+        "1 King Bed(s)",
+        "2 Queen Bed(s)",
+        "3 Single Bed(s)",
+        "1 Sofa Bed(s)-Single",
+        "1 Sofa Bed(s)-Double",
+        "1 Trundle(s)",
+        "1 Day Bed(s)",
+        "Coffee Maker"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1160/1160088.0.jpg"
     },
@@ -28401,17 +28251,17 @@
       "availability": [],
       "rates": [],
       "amenities": [
+        "4 # of Beach Badges",
+        "No Pets Accepted",
+        "Keurig",
+        "Beach Badges",
+        "Wireless Lan",
+        "1 TVs",
+        "Cable TV",
         "1 Queen Bed(s)",
         "1 Double Bed(s)",
         "4 Single Bed(s)",
-        "Coffee Maker",
-        "1 TVs",
-        "Cable TV",
-        "No Pets Accepted",
-        "Beach Badges",
-        "Wireless Lan",
-        "Keurig",
-        "4 # of Beach Badges"
+        "Coffee Maker"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1172/1172492.0.jpg"
     },
@@ -28429,9 +28279,6 @@
       "availability": [],
       "rates": [],
       "amenities": [
-        "3 Queen Bed(s)",
-        "2 Single Bed(s)",
-        "2  Sofa Bed(s)-Queen",
         "Coffee Maker",
         "Garage",
         "Parking",
@@ -28439,11 +28286,14 @@
         "Television",
         "3 TVs",
         "Cable TV",
+        "Wireless Lan",
+        "Beach Umbrella",
+        "3 Queen Bed(s)",
+        "2 Single Bed(s)",
+        "2  Sofa Bed(s)-Queen",
         "No Pets Accepted",
         "Beach Equipment",
-        "Wireless Lan",
-        "Keurig",
-        "Beach Umbrella"
+        "Keurig"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1167/1167241.0.jpg"
     },
@@ -28591,23 +28441,23 @@
         }
       ],
       "amenities": [
-        "1 King Bed(s)",
-        "1 Queen Bed(s)",
-        "2 Double Bed(s)",
-        "2 Single Bed(s)",
-        "Coffee Maker",
+        "Wireless Lan",
+        "Beach Badges",
+        "No Pets Accepted",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "3 TVs",
         "Cable TV",
-        "No Pets Accepted",
-        "Beach Badges",
-        "Wireless Lan",
+        "1 King Bed(s)",
+        "1 Queen Bed(s)",
+        "2 Double Bed(s)",
+        "2 Single Bed(s)",
+        "Coffee Maker",
         "Keurig",
-        "8 # of Beach Badges",
         "Beach Chairs",
-        "Beach Umbrella"
+        "Beach Umbrella",
+        "8 # of Beach Badges"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1163/1163721.0.jpg"
     },
@@ -28745,20 +28595,20 @@
         }
       ],
       "amenities": [
-        "1 Queen Bed(s)",
-        "4 Single Bed(s)",
-        "Coffee Maker",
         "Parking",
         "2 Parking Spaces",
+        "StreamingServices",
+        "6 # of Beach Badges",
         "Television",
         "2 TVs",
         "Cable TV",
-        "No Pets Accepted",
         "Wireless Lan",
         "Keurig",
         "Cable TV (Expanded)",
-        "6 # of Beach Badges",
-        "StreamingServices"
+        "No Pets Accepted",
+        "1 Queen Bed(s)",
+        "4 Single Bed(s)",
+        "Coffee Maker"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1160/1160596.0.jpg"
     },
@@ -28806,11 +28656,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 400.0
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -29256,6 +29101,12 @@
         }
       ],
       "amenities": [
+        "Smart TV",
+        "10 # of Beach Badges",
+        "Beach Chairs",
+        "Beach Umbrella",
+        "Beach Badges",
+        "Keurig",
         "2 King Bed(s)",
         "6 Single Bed(s)",
         "Coffee Maker",
@@ -29268,13 +29119,7 @@
         "BBQ Gas",
         "No Pets Accepted",
         "High Speed Internet",
-        "Beach Equipment",
-        "Beach Badges",
-        "Keurig",
-        "10 # of Beach Badges",
-        "Beach Chairs",
-        "Beach Umbrella",
-        "Smart TV"
+        "Beach Equipment"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1169/1169136.0.jpg"
     },
@@ -29768,11 +29613,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 285.71
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 285.71
@@ -30191,9 +30031,15 @@
       "availability": [
         {
           "checkin": "2027-07-17",
+          "checkout": "2027-07-24",
+          "status": "Available",
+          "avg_rate": 2600.0
+        },
+        {
+          "checkin": "2027-07-31",
           "checkout": "2027-08-21",
           "status": "Available",
-          "avg_rate": 2580.0
+          "avg_rate": 2566.66
         }
       ],
       "rates": [
@@ -30340,11 +30186,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 228.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -31062,11 +30903,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 371.42
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -32061,11 +31897,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 142.85
@@ -32505,19 +32336,19 @@
         }
       ],
       "amenities": [
-        "2 Queen Bed(s)",
-        "1  Sofa Bed(s)-Queen",
-        "Coffee Maker",
+        "TV Streaming Device",
+        "Free WiFi",
         "Parking",
         "1 Parking Spaces",
         "Television",
         "2 TVs",
         "Cable TV",
-        "No Pets Accepted",
         "Wireless Lan",
         "Keurig",
-        "TV Streaming Device",
-        "Free WiFi"
+        "Coffee Maker",
+        "No Pets Accepted",
+        "1  Sofa Bed(s)-Queen",
+        "2 Queen Bed(s)"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1165/1165091.0.jpg"
     },
@@ -32593,15 +32424,15 @@
         }
       ],
       "amenities": [
-        "Coffee Maker",
-        "No Pets Accepted",
-        "Wireless Lan",
         "1 Queen Bed(s)",
         "2 Single Bed(s)",
         "1  Sofa Bed(s)-Queen",
+        "Coffee Maker",
         "Television",
         "3 TVs",
-        "Cable TV"
+        "Cable TV",
+        "No Pets Accepted",
+        "Wireless Lan"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1169/1169194.0.jpg"
     },
@@ -32837,9 +32668,6 @@
       "availability": [],
       "rates": [],
       "amenities": [
-        "Beach Badges",
-        "4 # of Beach Badges",
-        "Wireless Lan",
         "1 Queen Bed(s)",
         "2 Single Bed(s)",
         "1  Sofa Bed(s)-Queen",
@@ -32850,7 +32678,10 @@
         "3 TVs",
         "Cable TV",
         "BBQ Gas",
-        "No Pets Accepted"
+        "No Pets Accepted",
+        "Beach Badges",
+        "Wireless Lan",
+        "4 # of Beach Badges"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1172/1172412.0.jpg"
     },
@@ -32868,18 +32699,18 @@
       "availability": [],
       "rates": [],
       "amenities": [
-        "Coffee Maker",
-        "1 Single Bed(s)",
-        "2 Double Bed(s)",
-        "3 Queen Bed(s)",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "2 TVs",
         "Cable TV",
-        "Wireless Lan",
+        "Coffee Maker",
+        "1 Single Bed(s)",
+        "2 Double Bed(s)",
+        "3 Queen Bed(s)",
         "BBQ Gas",
-        "No Pets Accepted"
+        "No Pets Accepted",
+        "Wireless Lan"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1169/1169658.0.jpg"
     },
@@ -32972,7 +32803,6 @@
         }
       ],
       "amenities": [
-        "Wireless Lan",
         "Garage",
         "Parking",
         "1 Parking Spaces",
@@ -32984,7 +32814,8 @@
         "2 Single Bed(s)",
         "2 Queen Bed(s)",
         "BBQ Gas",
-        "No Pets Accepted"
+        "No Pets Accepted",
+        "Wireless Lan"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1160/1160594.0.jpg"
     },
@@ -33093,21 +32924,21 @@
         }
       ],
       "amenities": [
-        "4 # of Beach Badges",
-        "1 Pyramid Bed(s)-Full",
-        "Wireless Lan",
-        "2 Parking Spaces",
-        "Television",
-        "2 TVs",
-        "Cable TV",
         "1 King Bed(s)",
         "1 Queen Bed(s)",
         "1 Double Bed(s)",
         "2 Single Bed(s)",
         "1 Trundle(s)",
         "Coffee Maker",
+        "2 Parking Spaces",
+        "Television",
+        "2 TVs",
+        "Cable TV",
         "No Pets Accepted",
-        "Beach Badges"
+        "Beach Badges",
+        "Wireless Lan",
+        "4 # of Beach Badges",
+        "1 Pyramid Bed(s)-Full"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1165/1165758.0.jpg"
     },
@@ -33333,16 +33164,16 @@
         }
       ],
       "amenities": [
-        "Coffee Maker",
-        "1  Sofa Bed(s)-Queen",
         "Parking",
         "Television",
+        "Coffee Maker",
+        "1  Sofa Bed(s)-Queen",
+        "BBQ Gas",
+        "No Pets Accepted",
+        "Wireless Lan",
         "2 # of Beach Badges",
         "Smart TV",
-        "1# of Smart TVs",
-        "No Pets Accepted",
-        "BBQ Gas",
-        "Wireless Lan"
+        "1# of Smart TVs"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1186/1186267.0.jpg"
     },
@@ -33500,6 +33331,7 @@
         }
       ],
       "amenities": [
+        "Garage",
         "2 Car Garage",
         "Parking",
         "2 Parking Spaces",
@@ -33510,15 +33342,14 @@
         "4 Single Bed(s)",
         "1 Queen Bed(s)",
         "No Pets Accepted",
-        "Wireless Lan",
-        "Garage",
-        "Beach Badges",
-        "Smart TV",
         "Beach Equipment",
-        "4 # of Beach Badges",
-        "6 # Beach Chairs",
+        "Beach Badges",
+        "Wireless Lan",
         "Keurig",
-        "TV Streaming Device"
+        "TV Streaming Device",
+        "4 # of Beach Badges",
+        "Smart TV",
+        "6 # Beach Chairs"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1161/1161551.0.jpg"
     },
@@ -33540,14 +33371,14 @@
         "2 Parking Spaces",
         "Television",
         "1 TVs",
-        "No Pets Accepted",
-        "Wireless Lan",
-        "BBQ Gas",
         "Coffee Maker",
-        "Free WiFi",
         "1 Futon(s)",
         "2 Single Bed(s)",
-        "3 Double Bed(s)"
+        "3 Double Bed(s)",
+        "BBQ Gas",
+        "No Pets Accepted",
+        "Wireless Lan",
+        "Free WiFi"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1168/1168751.0.jpg"
     },
@@ -33565,12 +33396,6 @@
       "availability": [],
       "rates": [],
       "amenities": [
-        "1 Single Bed(s)",
-        "1 Double Bed(s)",
-        "3 Queen Bed(s)",
-        "No Pets Accepted",
-        "Beach Badges",
-        "Wireless Lan",
         "Parking",
         "6 Parking Spaces",
         "Television",
@@ -33579,6 +33404,12 @@
         "Coffee Maker",
         "1 Pyramid Bed(s)",
         "1 Rollaway(s)",
+        "1 Single Bed(s)",
+        "1 Double Bed(s)",
+        "3 Queen Bed(s)",
+        "No Pets Accepted",
+        "Beach Badges",
+        "Wireless Lan",
         "8 # of Beach Badges"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1167/1167553.0.jpg"
@@ -33736,6 +33567,7 @@
       "amenities": [
         "1 Queen Bed(s)",
         "6 Single Bed(s)",
+        "Coffee Maker",
         "Garage",
         "1 Car Garage",
         "Parking",
@@ -33743,10 +33575,9 @@
         "Television",
         "3 TVs",
         "Cable TV",
-        "Wireless Lan",
-        "Coffee Maker",
         "BBQ Gas",
         "No Pets Accepted",
+        "Wireless Lan",
         "Cable TV (Expanded)"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1167/1167678.0.jpg"
@@ -33836,23 +33667,23 @@
         }
       ],
       "amenities": [
-        "6 # Beach Chairs",
-        "6 # of Beach Badges",
-        "Beach Chairs",
-        "Free WiFi",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "2 TVs",
         "Cable TV",
-        "No Pets Accepted",
-        "Beach Badges",
-        "Wireless Lan",
         "Coffee Maker",
         "1 Trundle(s)",
         "1 Bunk(s)",
         "5 Single Bed(s)",
-        "2 Queen Bed(s)"
+        "2 Queen Bed(s)",
+        "No Pets Accepted",
+        "Beach Badges",
+        "Wireless Lan",
+        "6 # of Beach Badges",
+        "Beach Chairs",
+        "Free WiFi",
+        "6 # Beach Chairs"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1163/1163931.0.jpg"
     },
@@ -33929,11 +33760,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 371.42
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -34206,29 +34032,29 @@
         }
       ],
       "amenities": [
-        "4 # of Beach Badges",
-        "Beach Chairs",
-        "Beach Umbrella",
-        "Smart TV",
-        "4 # Beach Chairs",
-        "Coffee Maker",
-        "1 Futon(s)",
-        "4 Single Bed(s)",
-        "1 Queen Bed(s)",
-        "1 King Bed(s)",
         "Garage",
         "1 Car Garage",
-        "Beach Badges",
-        "Keurig",
-        "TV Streaming Device",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "4 TVs",
         "Cable TV",
+        "Coffee Maker",
+        "1 Futon(s)",
+        "4 Single Bed(s)",
+        "1 Queen Bed(s)",
+        "1 King Bed(s)",
         "BBQ Gas",
+        "Beach Badges",
+        "Wireless Lan",
         "Pet Free",
-        "Wireless Lan"
+        "Keurig",
+        "TV Streaming Device",
+        "4 # of Beach Badges",
+        "Beach Chairs",
+        "Beach Umbrella",
+        "Smart TV",
+        "4 # Beach Chairs"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1167/1167077.0.jpg"
     },
@@ -34270,11 +34096,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 225.0
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -34417,20 +34238,20 @@
         }
       ],
       "amenities": [
-        "Television",
-        "3 TVs",
-        "Cable TV",
-        "Wireless Lan",
-        "Keurig",
-        "No Pets Accepted",
-        "Garage",
-        "Parking",
-        "2 Parking Spaces",
         "2 Queen Bed(s)",
         "2 Single Bed(s)",
         "1 Sofa Bed(s)-Double",
         "1 Bunk(s)",
-        "Coffee Maker"
+        "Coffee Maker",
+        "Garage",
+        "Parking",
+        "2 Parking Spaces",
+        "Television",
+        "3 TVs",
+        "Cable TV",
+        "No Pets Accepted",
+        "Wireless Lan",
+        "Keurig"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1166/1166036.0.jpg"
     },
@@ -34546,18 +34367,18 @@
         }
       ],
       "amenities": [
-        "1 King Bed(s)",
-        "1 Queen Bed(s)",
-        "1 Double Bed(s)",
-        "1 Sofa Bed(s)-Double",
-        "1 Rollaway(s)",
-        "Coffee Maker",
         "Garage",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "4 TVs",
         "Cable TV",
+        "Coffee Maker",
+        "1 Rollaway(s)",
+        "1 Sofa Bed(s)-Double",
+        "1 Double Bed(s)",
+        "1 Queen Bed(s)",
+        "1 King Bed(s)",
         "No Pets Accepted",
         "Wireless Lan",
         "Keurig"
@@ -34756,14 +34577,14 @@
         }
       ],
       "amenities": [
+        "1 Queen Bed(s)",
+        "1 Double Bed(s)",
+        "Coffee Maker",
         "Parking",
         "1 Parking Spaces",
         "Television",
         "1 TVs",
         "Cable TV",
-        "Coffee Maker",
-        "1 Double Bed(s)",
-        "1 Queen Bed(s)",
         "BBQ Gas",
         "No Pets Accepted",
         "Beach Badges",
@@ -34817,11 +34638,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 178.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -35604,11 +35420,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 500.0
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 500.0
@@ -36106,11 +35917,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 500.0
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -36772,11 +36578,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 250.0
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 250.0
@@ -37092,11 +36893,6 @@
       "availability": [],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 114.28
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 114.28
@@ -37118,14 +36914,14 @@
         }
       ],
       "amenities": [
-        "2 Queen Bed(s)",
-        "2 Single Bed(s)",
-        "1  Sofa Bed(s)-Queen",
-        "Coffee Maker",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "3 TVs",
+        "Coffee Maker",
+        "1  Sofa Bed(s)-Queen",
+        "2 Single Bed(s)",
+        "2 Queen Bed(s)",
         "No Pets Accepted",
         "Beach Equipment",
         "Wireless Lan",
@@ -37471,11 +37267,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 157.14
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -37826,11 +37617,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 228.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -38209,11 +37995,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 164.28
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -39080,11 +38861,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 171.42
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 171.42
@@ -39422,11 +39198,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 171.42
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -39986,17 +39757,17 @@
         }
       ],
       "amenities": [
-        "1 Queen Bed(s)",
-        "1 Double Bed(s)",
-        "3 Single Bed(s)",
-        "1 Bunk(s)",
-        "1 Futon(s)",
-        "Coffee Maker",
         "Parking",
         "1 Parking Spaces",
         "Television",
         "2 TVs",
         "Cable TV",
+        "Coffee Maker",
+        "1 Futon(s)",
+        "1 Bunk(s)",
+        "3 Single Bed(s)",
+        "1 Double Bed(s)",
+        "1 Queen Bed(s)",
         "No Pets Accepted",
         "Loft",
         "Wireless Lan",
@@ -40190,11 +39961,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 500.0
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -40481,11 +40247,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 642.85
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -40933,11 +40694,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 71.42
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -41532,11 +41288,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 178.57
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 178.57
@@ -41857,10 +41608,10 @@
           "avg_rate": 7875.0
         },
         {
-          "checkin": "2027-08-07",
+          "checkin": "2027-08-14",
           "checkout": "2027-08-21",
           "status": "Available",
-          "avg_rate": 7725.0
+          "avg_rate": 7575.0
         }
       ],
       "rates": [
@@ -42241,11 +41992,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 113.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -42862,11 +42608,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 328.57
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 328.57
@@ -43206,11 +42947,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 357.14
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -44049,11 +43785,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 214.28
@@ -44669,11 +44400,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 114.28
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 114.28
@@ -45115,11 +44841,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 271.42
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -45594,11 +45315,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 285.71
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 285.71
@@ -45895,11 +45611,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 271.42
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -46692,11 +46403,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 257.14
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 257.14
@@ -47050,11 +46756,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 257.14
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -47626,12 +47327,12 @@
         }
       ],
       "amenities": [
-        "2 Queen Bed(s)",
-        "2 Single Bed(s)",
         "Garage",
         "Parking",
         "2 Parking Spaces",
         "4 TVs",
+        "2 Single Bed(s)",
+        "2 Queen Bed(s)",
         "No Pets Accepted",
         "Wireless Lan",
         "Keurig"
@@ -47801,11 +47502,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 185.71
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -48271,11 +47967,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 314.28
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 314.28
@@ -48625,11 +48316,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 314.28
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -49700,11 +49386,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 642.85
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 642.85
@@ -49986,12 +49667,6 @@
         }
       ],
       "amenities": [
-        "2 King Bed(s)",
-        "2 Queen Bed(s)",
-        "9 Single Bed(s)",
-        "2  Sofa Bed(s)-Queen",
-        "2 Bunk(s)",
-        "1 Trundle(s)",
         "Garage",
         "Parking",
         "6 Parking Spaces",
@@ -50000,7 +49675,13 @@
         "Cable TV",
         "No Pets Accepted",
         "Wireless Lan",
-        "Keurig"
+        "Keurig",
+        "2 King Bed(s)",
+        "2 Queen Bed(s)",
+        "9 Single Bed(s)",
+        "2  Sofa Bed(s)-Queen",
+        "2 Bunk(s)",
+        "1 Trundle(s)"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1165/1165972.0.jpg"
     },
@@ -50106,21 +49787,21 @@
         }
       ],
       "amenities": [
+        "No Pets Accepted",
+        "Beach Equipment",
+        "Smart TV",
+        "Free WiFi",
+        "1# of Smart TVs",
+        "BBQ Gas",
+        "Wireless Lan",
+        "Parking",
+        "2 Parking Spaces",
+        "Cable TV",
         "1 Queen Bed(s)",
         "1 Double Bed(s)",
         "4 Single Bed(s)",
         "Coffee Maker",
-        "Parking",
-        "2 Parking Spaces",
-        "Cable TV",
-        "BBQ Gas",
-        "No Pets Accepted",
-        "Beach Equipment",
-        "Wireless Lan",
-        "Keurig",
-        "Smart TV",
-        "1# of Smart TVs",
-        "Free WiFi"
+        "Keurig"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1165/1165298.0.jpg"
     },
@@ -50304,6 +49985,8 @@
         }
       ],
       "amenities": [
+        "Keurig",
+        "Wireless Lan",
         "1 Queen Bed(s)",
         "1  Sofa Bed(s)-Queen",
         "Parking",
@@ -50311,9 +49994,7 @@
         "Television",
         "2 TVs",
         "Cable TV",
-        "No Pets Accepted",
-        "Wireless Lan",
-        "Keurig"
+        "No Pets Accepted"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1169/1169379.0.jpg"
     },
@@ -50345,16 +50026,16 @@
         "1 Queen Bed(s)",
         "1  Sofa Bed(s)-Queen",
         "Coffee Maker",
+        "Smart TV",
+        "1# of Smart TVs",
+        "Keurig",
+        "Wireless Lan",
         "Parking",
         "1 Parking Spaces",
         "Television",
         "1 TVs",
         "Cable TV",
-        "No Pets Accepted",
-        "Wireless Lan",
-        "Keurig",
-        "Smart TV",
-        "1# of Smart TVs"
+        "No Pets Accepted"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1171/1171465.0.jpg"
     },
@@ -50395,6 +50076,12 @@
           "avg_rate": 5400.0
         },
         {
+          "checkin": "2027-07-31",
+          "checkout": "2027-08-07",
+          "status": "Available",
+          "avg_rate": 5400.0
+        },
+        {
           "checkin": "2027-08-21",
           "checkout": "2027-09-04",
           "status": "Available",
@@ -50408,11 +50095,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -50885,6 +50567,7 @@
         }
       ],
       "amenities": [
+        "Free WiFi",
         "1 King Bed(s)",
         "2 Queen Bed(s)",
         "1 Double Bed(s)",
@@ -50898,8 +50581,7 @@
         "5 TVs",
         "Cable TV",
         "No Pets Accepted",
-        "Wireless Lan",
-        "Free WiFi"
+        "Wireless Lan"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1162/1162539.0.jpg"
     },
@@ -51073,23 +50755,23 @@
         }
       ],
       "amenities": [
-        "1 King Bed(s)",
-        "1 Queen Bed(s)",
-        "7 Single Bed(s)",
-        "2 Bunk(s)",
-        "1 Trundle(s)",
-        "Coffee Maker",
+        "No Pets Accepted",
+        "8 # of Beach Badges",
+        "Keurig",
+        "Beach Badges",
+        "Wireless Lan",
         "Garage",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "3 TVs",
         "Cable TV",
-        "No Pets Accepted",
-        "Beach Badges",
-        "Wireless Lan",
-        "Keurig",
-        "8 # of Beach Badges",
+        "1 King Bed(s)",
+        "1 Queen Bed(s)",
+        "7 Single Bed(s)",
+        "2 Bunk(s)",
+        "1 Trundle(s)",
+        "Coffee Maker",
         "Smart TV"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1167/1167487.0.jpg"
@@ -51200,19 +50882,19 @@
       "amenities": [
         "1 Queen Bed(s)",
         "2 Single Bed(s)",
+        "2 # of Beach Badges",
+        "Smart TV",
+        "3# of Smart TVs",
+        "Beach Badges",
+        "Pets Considered",
+        "Pets Accepted",
         "1 Day Bed(s)",
         "Coffee Maker",
         "Parking",
         "1 Parking Spaces",
         "Cable TV",
         "BBQ Gas",
-        "Pets Accepted",
-        "Beach Badges",
-        "Wireless Lan",
-        "Pets Considered",
-        "2 # of Beach Badges",
-        "Smart TV",
-        "3# of Smart TVs"
+        "Wireless Lan"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1173/1173347.0.jpg"
     },
@@ -51331,22 +51013,22 @@
         }
       ],
       "amenities": [
-        "1 Queen Bed(s)",
+        "Keurig",
+        "Beach Badges",
+        "Smart TV",
+        "No Pets Accepted",
         "1 Double Bed(s)",
         "2 Single Bed(s)",
         "1  Sofa Bed(s)-Queen",
-        "Coffee Maker",
+        "1 Queen Bed(s)",
+        "8 # of Beach Badges",
+        "Wireless Lan",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "4 TVs",
         "Cable TV",
-        "No Pets Accepted",
-        "Beach Badges",
-        "Wireless Lan",
-        "Keurig",
-        "8 # of Beach Badges",
-        "Smart TV"
+        "Coffee Maker"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1168/1168740.0.jpg"
     },
@@ -52155,7 +51837,7 @@
           "rate": 471.42
         },
         {
-          "checkin": "2026-12-04",
+          "checkin": "2026-12-05",
           "checkout": "2027-01-01",
           "rate": 400.0
         }
@@ -52240,11 +51922,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 192.85
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -54215,11 +53892,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 328.57
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 328.57
@@ -54405,11 +54077,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 357.14
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -54671,11 +54338,6 @@
       "availability": [],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 428.57
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 428.57
@@ -54718,11 +54380,6 @@
       "sleeps": "7",
       "availability": [],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 485.71
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -54815,11 +54472,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -55610,23 +55262,23 @@
         }
       ],
       "amenities": [
-        "2 Queen Bed(s)",
-        "4 Single Bed(s)",
-        "1 Bunk(s)",
-        "1 Trundle(s)",
-        "Coffee Maker",
+        "Pets Considered",
+        "Keurig",
+        "Smart TV",
+        "1# of Smart TVs",
+        "Pets Accepted",
         "Garage",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "2 TVs",
         "Cable TV",
-        "Pets Accepted",
-        "Wireless Lan",
-        "Pets Considered",
-        "Keurig",
-        "Smart TV",
-        "1# of Smart TVs"
+        "2 Queen Bed(s)",
+        "4 Single Bed(s)",
+        "1 Bunk(s)",
+        "1 Trundle(s)",
+        "Coffee Maker",
+        "Wireless Lan"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1167/1167187.0.jpg"
     },
@@ -55895,26 +55547,26 @@
         }
       ],
       "amenities": [
+        "No Pets Accepted",
+        "Beach Equipment",
+        "Beach Badges",
+        "Wireless Lan",
+        "8 # of Beach Badges",
+        "Smart TV",
+        "4# of Smart TVs",
+        "1 Twin Xl",
+        "Garage",
+        "Parking",
+        "2 Parking Spaces",
+        "Cable TV",
+        "Keurig",
+        "4 # Beach Chairs",
         "1 King Bed(s)",
         "1 Queen Bed(s)",
         "1 Double Bed(s)",
         "1 Sofa Bed(s)-Double",
         "1 Pyramid Bed(s)",
-        "Coffee Maker",
-        "Garage",
-        "Parking",
-        "2 Parking Spaces",
-        "Cable TV",
-        "No Pets Accepted",
-        "Beach Equipment",
-        "Beach Badges",
-        "Wireless Lan",
-        "Keurig",
-        "8 # of Beach Badges",
-        "Smart TV",
-        "4# of Smart TVs",
-        "1 Twin Xl",
-        "4 # Beach Chairs"
+        "Coffee Maker"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1165/1165350.0.jpg"
     },
@@ -56445,11 +56097,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 1000.0
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 1000.0
@@ -56760,11 +56407,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -57225,11 +56867,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 428.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -58004,11 +57641,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 157.14
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 157.14
@@ -58345,11 +57977,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 357.14
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -58854,11 +58481,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 714.28
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 714.28
@@ -59201,11 +58823,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 192.85
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -59756,11 +59373,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 357.14
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 357.14
@@ -60076,6 +59688,11 @@
       "sleeps": "8",
       "availability": [],
       "rates": [
+        {
+          "checkin": "2027-07-10",
+          "checkout": "2027-07-17",
+          "rate": 628.57
+        },
         {
           "checkin": "2027-08-21",
           "checkout": "2027-08-28",
@@ -60943,11 +60560,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 285.71
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 285.71
@@ -61209,11 +60821,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 427.85
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -61652,6 +61259,12 @@
           "avg_rate": 2500.0
         },
         {
+          "checkin": "2027-07-10",
+          "checkout": "2027-07-17",
+          "status": "Available",
+          "avg_rate": 3750.0
+        },
+        {
           "checkin": "2027-08-21",
           "checkout": "2027-11-06",
           "status": "Available",
@@ -61838,11 +61451,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 114.28
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -62177,11 +61785,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 128.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -63903,11 +63506,6 @@
       "availability": [],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 428.57
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 428.57
@@ -63992,14 +63590,14 @@
       "availability": [],
       "rates": [],
       "amenities": [
+        "2 Queen Bed(s)",
+        "1  Sofa Bed(s)-Queen",
+        "Coffee Maker",
         "Parking",
         "1 Parking Spaces",
         "Television",
         "1 TVs",
         "Cable TV",
-        "Coffee Maker",
-        "1  Sofa Bed(s)-Queen",
-        "2 Queen Bed(s)",
         "BBQ Gas",
         "No Pets Accepted",
         "Wireless Lan"
@@ -64324,11 +63922,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 357.14
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -64941,11 +64534,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 92.85
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 92.85
@@ -65452,11 +65040,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 128.57
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 128.57
@@ -65801,11 +65384,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 171.42
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 171.42
@@ -66100,11 +65678,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 135.71
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -66519,14 +66092,9 @@
       ],
       "rates": [
         {
-          "checkin": "2026-12-04",
+          "checkin": "2026-12-05",
           "checkout": "2027-01-02",
           "rate": 1350.0
-        },
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 192.85
         },
         {
           "checkin": "2026-12-05",
@@ -66847,11 +66415,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 185.71
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -67188,11 +66751,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 285.71
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -68354,11 +67912,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 142.85
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 142.85
@@ -68502,11 +68055,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 142.85
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -68691,11 +68239,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 557.14
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -69182,11 +68725,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 357.14
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 357.14
@@ -69605,11 +69143,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 264.28
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 264.28
@@ -69966,11 +69499,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 214.28
@@ -70291,11 +69819,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 428.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -70833,11 +70356,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 428.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -71597,11 +71115,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 357.14
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 357.14
@@ -71802,7 +71315,7 @@
           "rate": 385.71
         },
         {
-          "checkin": "2026-12-04",
+          "checkin": "2026-12-05",
           "checkout": "2026-12-26",
           "rate": 150.0
         }
@@ -71872,11 +71385,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 378.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -72262,11 +71770,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 128.57
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 128.57
@@ -72614,11 +72117,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 471.42
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -72968,11 +72466,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 571.42
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -73343,7 +72836,7 @@
       ],
       "rates": [
         {
-          "checkin": "2026-12-04",
+          "checkin": "2026-12-05",
           "checkout": "2026-12-31",
           "rate": 350.0
         },
@@ -73351,11 +72844,6 @@
           "checkin": "2026-12-31",
           "checkout": "2027-01-01",
           "rate": 500.0
-        },
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 228.57
         },
         {
           "checkin": "2026-12-05",
@@ -74763,11 +74251,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 150.0
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 150.0
@@ -75262,11 +74745,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 185.71
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -75923,9 +75401,15 @@
         },
         {
           "checkin": "2027-06-19",
+          "checkout": "2027-07-17",
+          "status": "Available",
+          "avg_rate": 9625.0
+        },
+        {
+          "checkin": "2027-07-24",
           "checkout": "2027-08-28",
           "status": "Available",
-          "avg_rate": 10700.0
+          "avg_rate": 11300.0
         },
         {
           "checkin": "2027-10-02",
@@ -75935,11 +75419,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 785.71
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -76556,11 +76035,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 428.57
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 428.57
@@ -76735,11 +76209,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 107.14
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -77303,11 +76772,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 214.28
@@ -77589,14 +77053,6 @@
         }
       ],
       "amenities": [
-        "1 King Bed(s)",
-        "1 Queen Bed(s)",
-        "1 Double Bed(s)",
-        "3 Single Bed(s)",
-        "1  Sofa Bed(s)-Queen",
-        "1 Bunk(s)",
-        "1 Trundle(s)",
-        "Coffee Maker",
         "Garage",
         "Parking",
         "1 Parking Spaces",
@@ -77607,6 +77063,14 @@
         "Pets Accepted",
         "Wireless Lan",
         "Pets Considered",
+        "1  Sofa Bed(s)-Queen",
+        "1 Bunk(s)",
+        "1 Trundle(s)",
+        "Coffee Maker",
+        "1 King Bed(s)",
+        "1 Queen Bed(s)",
+        "1 Double Bed(s)",
+        "3 Single Bed(s)",
         "Beach Chairs",
         "Free WiFi",
         "8 # Beach Chairs"
@@ -77810,11 +77274,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 357.14
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -78483,11 +77942,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 128.57
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 128.57
@@ -78827,11 +78281,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -79177,11 +78626,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 428.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -80111,11 +79555,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 150.0
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 150.0
@@ -80628,11 +80067,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 257.14
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -81167,11 +80601,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 142.85
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 142.85
@@ -81550,11 +80979,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 357.14
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 428.57
@@ -81801,11 +81225,6 @@
           "checkin": "2027-04-19",
           "checkout": "2027-05-16",
           "rate": 55.0
-        },
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
         },
         {
           "checkin": "2026-12-05",
@@ -82112,11 +81531,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 114.28
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -82445,11 +81859,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 357.14
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 357.14
@@ -82770,11 +82179,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 357.14
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 357.14
@@ -82837,11 +82241,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 400.0
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -82926,11 +82325,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 428.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -83285,11 +82679,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 214.28
@@ -83539,12 +82928,12 @@
         "Television",
         "5 TVs",
         "Cable TV",
-        "Wireless Lan",
-        "Keurig",
-        "Cable TV (Expanded)",
         "No Pets Accepted",
         "Beach Equipment",
         "Beach Badges",
+        "Wireless Lan",
+        "Keurig",
+        "Cable TV (Expanded)",
         "6 # of Beach Badges",
         "Beach Chairs",
         "Smart TV",
@@ -83591,11 +82980,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 142.85
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -83868,24 +83252,24 @@
         }
       ],
       "amenities": [
-        "6 # of Beach Badges",
-        "2 # Beach Chairs",
-        "StreetParking",
-        "No Pets Accepted",
-        "Wireless Lan",
+        "3 Queen Bed(s)",
+        "1  Sofa Bed(s)-Queen",
+        "Coffee Maker",
+        "Garage",
+        "1 Car Garage",
+        "Parking",
         "1 Parking Spaces",
         "Television",
         "1 TVs",
         "Cable TV",
+        "No Pets Accepted",
         "Beach Equipment",
-        "Beach Chairs",
         "Beach Badges",
-        "Garage",
-        "1 Car Garage",
-        "Parking",
-        "Coffee Maker",
-        "3 Queen Bed(s)",
-        "1  Sofa Bed(s)-Queen"
+        "Wireless Lan",
+        "6 # of Beach Badges",
+        "Beach Chairs",
+        "2 # Beach Chairs",
+        "StreetParking"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1259/1259363.0.jpg"
     },
@@ -83937,24 +83321,24 @@
         }
       ],
       "amenities": [
-        "Coffee Maker",
-        "Garage",
-        "1 Car Garage",
-        "Parking",
-        "1 Parking Spaces",
-        "2 TVs",
-        "Cable TV",
-        "BBQ Gas",
-        "Wireless Lan",
         "4 King Bed(s)",
         "6 Single Bed(s)",
         "1  Sofa Bed(s)-Queen",
         "2 Bunk(s)",
         "2 Trundle(s)",
+        "Coffee Maker",
+        "Garage",
+        "1 Car Garage",
+        "Parking",
+        "1 Parking Spaces",
+        "Television",
+        "2 TVs",
+        "Cable TV",
+        "BBQ Gas",
         "No Pets Accepted",
+        "Wireless Lan",
         "Keurig",
-        "Cable TV (Expanded)",
-        "Television"
+        "Cable TV (Expanded)"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1218/1218112.0.jpg"
     },
@@ -84002,11 +83386,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 357.14
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -84334,11 +83713,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 285.71
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 285.71
@@ -84569,11 +83943,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 228.57
-        },
-        {
           "checkin": "2027-07-03",
           "checkout": "2027-07-10",
           "rate": 342.85
@@ -84677,11 +84046,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 421.42
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -85035,11 +84399,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 427.85
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 427.85
@@ -85114,11 +84473,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 271.42
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -85582,9 +84936,9 @@
       "availability": [
         {
           "checkin": "2027-05-22",
-          "checkout": "2027-06-12",
+          "checkout": "2027-06-05",
           "status": "Available",
-          "avg_rate": 2766.66
+          "avg_rate": 2600.0
         },
         {
           "checkin": "2027-06-26",
@@ -85736,11 +85090,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 200.0
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -86107,11 +85456,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 428.57
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 428.57
@@ -86457,11 +85801,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 314.28
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -87196,15 +86535,15 @@
         }
       ],
       "amenities": [
-        "2 Queen Bed(s)",
-        "2 Single Bed(s)",
-        "Coffee Maker",
         "Garage",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "3 TVs",
         "Cable TV",
+        "Coffee Maker",
+        "2 Single Bed(s)",
+        "2 Queen Bed(s)",
         "No Pets Accepted",
         "Beach Equipment",
         "Wireless Lan",
@@ -87459,11 +86798,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 285.71
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -88047,11 +87381,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 235.71
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -89098,11 +88427,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 428.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -90488,11 +89812,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 85.71
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 85.71
@@ -90559,11 +89878,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 185.71
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -93092,11 +92406,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 171.42
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 171.42
@@ -93433,17 +92742,17 @@
         }
       ],
       "amenities": [
+        "1 King Bed(s)",
+        "2 Queen Bed(s)",
+        "2 Single Bed(s)",
+        "1  Sofa Bed(s)-Queen",
+        "Coffee Maker",
         "Garage",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "4 TVs",
         "Cable TV",
-        "Coffee Maker",
-        "1  Sofa Bed(s)-Queen",
-        "2 Single Bed(s)",
-        "2 Queen Bed(s)",
-        "1 King Bed(s)",
         "BBQ Gas",
         "No Pets Accepted",
         "Beach Equipment",
@@ -93964,14 +93273,14 @@
         }
       ],
       "amenities": [
+        "2 Queen Bed(s)",
+        "2 Double Bed(s)",
+        "Coffee Maker",
         "Parking",
         "1 Parking Spaces",
         "Television",
         "2 TVs",
         "Cable TV",
-        "Coffee Maker",
-        "2 Double Bed(s)",
-        "2 Queen Bed(s)",
         "No Pets Accepted",
         "Wireless Lan",
         "Free WiFi"
@@ -94096,12 +93405,6 @@
           "checkout": "2027-07-03",
           "status": "Available",
           "avg_rate": 3400.0
-        },
-        {
-          "checkin": "2027-07-10",
-          "checkout": "2027-07-17",
-          "status": "Available",
-          "avg_rate": 3600.0
         },
         {
           "checkin": "2027-08-14",
@@ -94685,11 +93988,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 357.14
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -95536,11 +94834,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 428.57
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 428.57
@@ -96030,11 +95323,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 264.28
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 264.28
@@ -96485,15 +95773,15 @@
         }
       ],
       "amenities": [
-        "1 Queen Bed(s)",
-        "1 Double Bed(s)",
-        "Coffee Maker",
         "Garage",
         "Parking",
         "1 Parking Spaces",
         "Television",
         "2 TVs",
         "Cable TV",
+        "Coffee Maker",
+        "1 Double Bed(s)",
+        "1 Queen Bed(s)",
         "BBQ Gas",
         "No Pets Accepted",
         "High Speed Internet",
@@ -96530,11 +95818,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 85.71
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -96960,11 +96243,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 285.71
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 285.71
@@ -97042,11 +96320,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 357.14
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -97375,9 +96648,15 @@
         },
         {
           "checkin": "2027-05-29",
+          "checkout": "2027-06-05",
+          "status": "Available",
+          "avg_rate": 4000.0
+        },
+        {
+          "checkin": "2027-06-12",
           "checkout": "2027-06-19",
           "status": "Available",
-          "avg_rate": 5266.66
+          "avg_rate": 6500.0
         },
         {
           "checkin": "2027-09-25",
@@ -97387,11 +96666,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 385.71
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -97733,11 +97007,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 257.14
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -98930,11 +98199,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 228.57
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 228.57
@@ -99271,11 +98535,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 200.0
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -99824,11 +99083,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 285.71
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 285.71
@@ -100168,11 +99422,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 428.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -100703,11 +99952,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 571.42
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 571.42
@@ -100988,7 +100232,7 @@
           "rate": 571.42
         },
         {
-          "checkin": "2026-12-04",
+          "checkin": "2026-12-05",
           "checkout": "2026-12-19",
           "rate": 750.0
         }
@@ -101510,11 +100754,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 242.85
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 171.42
@@ -101591,11 +100830,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 71.42
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -101914,11 +101148,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 214.28
@@ -102221,11 +101450,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 350.0
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 350.0
@@ -102479,11 +101703,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 278.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -102823,11 +102042,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 357.14
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -103740,11 +102954,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 171.42
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 171.42
@@ -104382,11 +103591,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 328.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -105402,11 +104606,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 214.28
@@ -105929,11 +105128,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 142.85
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 142.85
@@ -106392,11 +105586,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 228.57
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 228.57
@@ -106724,11 +105913,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -107213,11 +106397,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 271.42
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 271.42
@@ -107646,11 +106825,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 300.0
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -108090,11 +107264,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 70.71
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 70.71
@@ -108450,11 +107619,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 392.85
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -109731,11 +108895,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 128.57
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 128.57
@@ -110762,11 +109921,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 500.0
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 500.0
@@ -110826,11 +109980,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 127.85
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -111179,11 +110328,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 200.0
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -112656,11 +111800,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 285.71
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 257.14
@@ -112934,11 +112073,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -113472,11 +112606,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 171.42
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -114257,11 +113386,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 478.57
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 478.57
@@ -114585,14 +113709,14 @@
         }
       ],
       "amenities": [
-        "3 Queen Bed(s)",
-        "2 Single Bed(s)",
-        "Coffee Maker",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "3 TVs",
         "Cable TV",
+        "Coffee Maker",
+        "2 Single Bed(s)",
+        "3 Queen Bed(s)",
         "BBQ Charcoal",
         "No Pets Accepted",
         "Beach Badges",
@@ -114629,11 +113753,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 107.14
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -114994,14 +114113,14 @@
         }
       ],
       "amenities": [
-        "2 Queen Bed(s)",
-        "1 Futon(s)",
-        "Coffee Maker",
         "Parking",
         "1 Parking Spaces",
         "Television",
         "2 TVs",
         "Cable TV",
+        "Coffee Maker",
+        "1 Futon(s)",
+        "2 Queen Bed(s)",
         "No Pets Accepted",
         "Wireless Lan",
         "Free WiFi"
@@ -115201,11 +114320,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 171.42
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -115601,11 +114715,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 242.85
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -116341,11 +115450,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 285.71
-        },
-        {
           "checkin": "2027-05-01",
           "checkout": "2027-05-08",
           "rate": 271.42
@@ -116497,18 +115601,18 @@
         }
       ],
       "amenities": [
+        "1 King Bed(s)",
+        "2 Queen Bed(s)",
+        "3 Single Bed(s)",
+        "1  Sofa Bed(s)-Queen",
+        "1 Trundle(s)",
+        "Coffee Maker",
         "Garage",
         "Parking",
         "3 Parking Spaces",
         "Television",
         "5 TVs",
         "Cable TV",
-        "Coffee Maker",
-        "1 Trundle(s)",
-        "1  Sofa Bed(s)-Queen",
-        "3 Single Bed(s)",
-        "2 Queen Bed(s)",
-        "1 King Bed(s)",
         "BBQ Gas",
         "No Pets Accepted",
         "Wireless Lan",
@@ -116543,11 +115647,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 314.28
-        },
         {
           "checkin": "2027-05-01",
           "checkout": "2027-05-08",
@@ -116810,11 +115909,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 442.85
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -117860,11 +116954,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 142.85
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -119147,11 +118236,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 214.28
@@ -119664,11 +118748,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 171.42
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -120761,11 +119840,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 171.42
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 171.42
@@ -121612,11 +120686,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 142.85
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 142.85
@@ -122007,11 +121076,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 171.42
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -122517,11 +121581,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 228.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -123753,11 +122812,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 157.14
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 157.14
@@ -124423,11 +123477,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 214.28
@@ -124749,13 +123798,7 @@
       "half_baths": "0",
       "sleeps": "4",
       "availability": [],
-      "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 114.28
-        }
-      ],
+      "rates": [],
       "amenities": [
         "1 Queen Bed(s)",
         "1 Sofa Bed(s)-Double",
@@ -124840,11 +123883,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 228.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -125827,7 +124865,7 @@
           "rate": 642.85
         },
         {
-          "checkin": "2026-12-04",
+          "checkin": "2026-12-05",
           "checkout": "2027-01-02",
           "rate": 350.0
         }
@@ -126306,11 +125344,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 257.14
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 257.14
@@ -126781,11 +125814,6 @@
       "availability": [],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 285.71
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 107.14
@@ -126882,11 +125910,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 357.14
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -127930,7 +126953,7 @@
         },
         {
           "checkin": "2027-07-17",
-          "checkout": "2027-07-31",
+          "checkout": "2027-07-24",
           "status": "Available",
           "avg_rate": 3295.0
         },
@@ -127942,11 +126965,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -128790,11 +127808,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 428.57
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 428.57
@@ -129199,11 +128212,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 228.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -129979,11 +128987,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 192.85
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 192.85
@@ -130438,11 +129441,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 250.0
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -131153,11 +130151,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 99.71
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 99.71
@@ -131472,11 +130465,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 127.85
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 127.85
@@ -131561,11 +130549,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 714.28
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -131875,11 +130858,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 342.85
-        },
-        {
           "checkin": "2027-03-13",
           "checkout": "2027-03-20",
           "rate": 200.0
@@ -132139,11 +131117,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 421.42
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -132427,10 +131400,10 @@
       "sleeps": "15",
       "availability": [
         {
-          "checkin": "2027-06-19",
+          "checkin": "2027-06-26",
           "checkout": "2027-07-03",
           "status": "Available",
-          "avg_rate": 10500.0
+          "avg_rate": 11000.0
         },
         {
           "checkin": "2027-08-21",
@@ -133016,11 +131989,6 @@
           "checkin": "2027-05-31",
           "checkout": "2027-06-05",
           "rate": 300.0
-        },
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 171.42
         },
         {
           "checkin": "2026-12-05",
@@ -134235,11 +133203,6 @@
       "availability": [],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 314.28
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 314.28
@@ -134297,11 +133260,6 @@
       "availability": [],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 314.28
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 314.28
@@ -134353,11 +133311,6 @@
       "sleeps": "6",
       "availability": [],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 142.85
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -134428,11 +133381,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 428.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -134755,11 +133703,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -136100,11 +135043,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 242.85
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 242.85
@@ -136512,11 +135450,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 371.42
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -137274,11 +136207,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 85.0
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 85.0
@@ -137394,7 +136322,7 @@
           "rate": 142.85
         },
         {
-          "checkin": "2026-12-04",
+          "checkin": "2026-12-05",
           "checkout": "2026-12-25",
           "rate": 200.0
         }
@@ -138292,11 +137220,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 214.28
@@ -138597,11 +137520,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 228.57
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 228.57
@@ -138856,11 +137774,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -139990,11 +138903,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 357.14
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 357.14
@@ -140444,11 +139352,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 285.71
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 285.71
@@ -140767,11 +139670,6 @@
       "sleeps": "8",
       "availability": [],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 135.71
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -141149,11 +140047,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 142.85
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 142.85
@@ -141424,11 +140317,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 357.14
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -142633,16 +141521,16 @@
         }
       ],
       "amenities": [
-        "2 Queen Bed(s)",
-        "2 Single Bed(s)",
-        "1  Sofa Bed(s)-Queen",
-        "Coffee Maker",
         "Garage",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "1 TVs",
         "Cable TV",
+        "Coffee Maker",
+        "1  Sofa Bed(s)-Queen",
+        "2 Single Bed(s)",
+        "2 Queen Bed(s)",
         "No Pets Accepted",
         "Beach Equipment",
         "Wireless Lan",
@@ -142694,18 +141582,13 @@
           "avg_rate": 5000.0
         },
         {
-          "checkin": "2027-07-31",
+          "checkin": "2027-08-07",
           "checkout": "2028-01-01",
           "status": "Available",
-          "avg_rate": 2209.09
+          "avg_rate": 2076.19
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 142.85
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -143019,11 +141902,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 571.42
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 571.42
@@ -143248,11 +142126,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 357.14
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 357.14
@@ -143339,11 +142212,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 117.85
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -143561,11 +142429,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 428.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -144823,11 +143686,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 285.71
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 285.71
@@ -145145,11 +144003,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 428.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -145679,16 +144532,22 @@
       "sleeps": "10",
       "availability": [
         {
-          "checkin": "2026-09-19",
-          "checkout": "2027-01-02",
+          "checkin": "2026-11-29",
+          "checkout": "2027-01-01",
           "status": "Available",
-          "avg_rate": 7770.0
+          "avg_rate": 7430.0
         },
         {
           "checkin": "2027-04-03",
+          "checkout": "2027-06-19",
+          "status": "Available",
+          "avg_rate": 10706.27
+        },
+        {
+          "checkin": "2027-06-26",
           "checkout": "2027-07-03",
           "status": "Available",
-          "avg_rate": 11878.76
+          "avg_rate": 18885.0
         },
         {
           "checkin": "2027-07-10",
@@ -145704,11 +144563,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 1055.71
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -145917,11 +144771,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 970.0
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 970.0
@@ -146109,23 +144958,18 @@
         },
         {
           "checkin": "2027-07-24",
-          "checkout": "2027-08-07",
+          "checkout": "2027-07-31",
           "status": "Available",
           "avg_rate": 12100.0
         },
         {
-          "checkin": "2027-08-21",
+          "checkin": "2027-08-28",
           "checkout": "2027-09-04",
           "status": "Available",
-          "avg_rate": 10322.5
+          "avg_rate": 9545.0
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 484.28
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -146321,6 +145165,12 @@
         },
         {
           "checkin": "2027-07-17",
+          "checkout": "2027-07-31",
+          "status": "Available",
+          "avg_rate": 13210.0
+        },
+        {
+          "checkin": "2027-08-07",
           "checkout": "2027-08-14",
           "status": "Available",
           "avg_rate": 13210.0
@@ -146333,11 +145183,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 512.85
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -146525,9 +145370,15 @@
         },
         {
           "checkin": "2027-04-03",
+          "checkout": "2027-05-06",
+          "status": "Available",
+          "avg_rate": 3946.6
+        },
+        {
+          "checkin": "2027-05-09",
           "checkout": "2027-06-12",
           "status": "Available",
-          "avg_rate": 4848.8
+          "avg_rate": 5751.0
         },
         {
           "checkin": "2027-06-19",
@@ -146549,11 +145400,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 441.42
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -146733,16 +145579,28 @@
       "sleeps": "8",
       "availability": [
         {
-          "checkin": "2026-10-31",
+          "checkin": "2026-12-05",
           "checkout": "2026-12-19",
           "status": "Available",
-          "avg_rate": 974.28
+          "avg_rate": 950.0
         },
         {
           "checkin": "2027-04-03",
+          "checkout": "2027-05-28",
+          "status": "Available",
+          "avg_rate": 4121.62
+        },
+        {
+          "checkin": "2027-05-31",
+          "checkout": "2027-06-12",
+          "status": "Available",
+          "avg_rate": 2750.0
+        },
+        {
+          "checkin": "2027-06-19",
           "checkout": "2027-08-07",
           "status": "Available",
-          "avg_rate": 4249.05
+          "avg_rate": 4923.57
         },
         {
           "checkin": "2027-08-21",
@@ -146752,11 +145610,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 135.71
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -146937,23 +145790,18 @@
         },
         {
           "checkin": "2027-04-03",
-          "checkout": "2027-08-07",
+          "checkout": "2027-06-12",
           "status": "Available",
-          "avg_rate": 3084.61
+          "avg_rate": 1751.3
         },
         {
-          "checkin": "2027-08-21",
-          "checkout": "2027-09-18",
+          "checkin": "2027-06-19",
+          "checkout": "2027-08-07",
           "status": "Available",
-          "avg_rate": 3355.0
+          "avg_rate": 4923.57
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 145.71
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -147125,16 +145973,22 @@
       "sleeps": "8",
       "availability": [
         {
-          "checkin": "2026-08-29",
-          "checkout": "2027-01-02",
+          "checkin": "2027-04-03",
+          "checkout": "2027-05-01",
           "status": "Available",
-          "avg_rate": 1137.22
+          "avg_rate": 985.0
         },
         {
-          "checkin": "2027-04-03",
+          "checkin": "2027-05-29",
+          "checkout": "2027-06-12",
+          "status": "Available",
+          "avg_rate": 1972.0
+        },
+        {
+          "checkin": "2027-06-19",
           "checkout": "2027-08-14",
           "status": "Available",
-          "avg_rate": 2462.52
+          "avg_rate": 3876.87
         },
         {
           "checkin": "2027-08-21",
@@ -147144,11 +145998,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 128.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -147354,9 +146203,15 @@
       "availability": [
         {
           "checkin": "2027-04-10",
+          "checkout": "2027-05-29",
+          "status": "Available",
+          "avg_rate": 1992.85
+        },
+        {
+          "checkin": "2027-06-05",
           "checkout": "2027-06-12",
           "status": "Available",
-          "avg_rate": 2055.55
+          "avg_rate": 2600.0
         },
         {
           "checkin": "2027-07-17",
@@ -147581,11 +146436,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 148.0
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -147944,11 +146794,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 414.28
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -148619,11 +147464,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 170.71
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 170.71
@@ -148906,11 +147746,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 571.42
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -150802,11 +149637,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 153.57
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 153.57
@@ -151110,11 +149940,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 185.71
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -152021,9 +150846,9 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-05",
+          "checkin": "2026-12-05",
           "checkout": "2027-04-05",
-          "rate": 73.33
+          "rate": 70.96
         }
       ],
       "amenities": [
@@ -152245,11 +151070,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 114.28
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -152730,11 +151550,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 142.85
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 142.85
@@ -152824,11 +151639,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 328.57
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -153167,11 +151977,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 135.71
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -153645,11 +152450,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 171.42
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -155023,11 +153823,6 @@
       ],
       "rates": [
         {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
-        },
-        {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
           "rate": 214.28
@@ -155600,11 +154395,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 114.28
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -156397,11 +155187,6 @@
         }
       ],
       "rates": [
-        {
-          "checkin": "2026-11-28",
-          "checkout": "2026-12-05",
-          "rate": 214.28
-        },
         {
           "checkin": "2026-12-05",
           "checkout": "2026-12-12",
@@ -160008,22 +158793,254 @@
         "1 Bunk(s)",
         "Coffee Maker",
         "Garage",
+        "No Pets Accepted",
+        "Beach Equipment",
+        "Beach Badges",
+        "Wireless Lan",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "2 TVs",
         "BBQ Gas",
-        "No Pets Accepted",
-        "Beach Equipment",
-        "Beach Badges",
-        "Wireless Lan",
-        "Keurig",
         "6 # of Beach Badges",
         "Beach Chairs",
         "Beach Umbrella",
-        "6 # Beach Chairs"
+        "6 # Beach Chairs",
+        "Keurig"
       ],
-      "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1271/1271859.11.jpg"
+      "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1271/1271859.0.jpg"
+    },
+    {
+      "ref_id": "1272166",
+      "name": "50 W. Station Road",
+      "street": "50 W. Station Road",
+      "type": "House",
+      "floor": "Single",
+      "unit": "Single",
+      "bedrooms": "4",
+      "baths": "2",
+      "half_baths": "0",
+      "sleeps": "10",
+      "availability": [
+        {
+          "checkin": "2027-04-03",
+          "checkout": "2027-11-06",
+          "status": "Available",
+          "avg_rate": 6107.69
+        }
+      ],
+      "rates": [
+        {
+          "checkin": "2027-04-03",
+          "checkout": "2027-04-10",
+          "rate": 271.42
+        },
+        {
+          "checkin": "2027-04-10",
+          "checkout": "2027-04-17",
+          "rate": 271.42
+        },
+        {
+          "checkin": "2027-04-17",
+          "checkout": "2027-04-24",
+          "rate": 271.42
+        },
+        {
+          "checkin": "2027-04-24",
+          "checkout": "2027-05-01",
+          "rate": 271.42
+        },
+        {
+          "checkin": "2027-05-01",
+          "checkout": "2027-05-08",
+          "rate": 271.42
+        },
+        {
+          "checkin": "2027-05-08",
+          "checkout": "2027-05-15",
+          "rate": 271.42
+        },
+        {
+          "checkin": "2027-05-15",
+          "checkout": "2027-05-22",
+          "rate": 271.42
+        },
+        {
+          "checkin": "2027-05-22",
+          "checkout": "2027-05-29",
+          "rate": 414.28
+        },
+        {
+          "checkin": "2027-05-29",
+          "checkout": "2027-06-05",
+          "rate": 414.28
+        },
+        {
+          "checkin": "2027-06-05",
+          "checkout": "2027-06-12",
+          "rate": 414.28
+        },
+        {
+          "checkin": "2027-06-12",
+          "checkout": "2027-06-19",
+          "rate": 557.14
+        },
+        {
+          "checkin": "2027-06-19",
+          "checkout": "2027-06-26",
+          "rate": 557.14
+        },
+        {
+          "checkin": "2027-06-26",
+          "checkout": "2027-07-03",
+          "rate": 628.57
+        },
+        {
+          "checkin": "2027-07-03",
+          "checkout": "2027-07-10",
+          "rate": 628.57
+        },
+        {
+          "checkin": "2027-07-10",
+          "checkout": "2027-07-17",
+          "rate": 628.57
+        },
+        {
+          "checkin": "2027-07-17",
+          "checkout": "2027-07-24",
+          "rate": 628.57
+        },
+        {
+          "checkin": "2027-07-24",
+          "checkout": "2027-07-31",
+          "rate": 628.57
+        },
+        {
+          "checkin": "2027-07-31",
+          "checkout": "2027-08-07",
+          "rate": 628.57
+        },
+        {
+          "checkin": "2027-08-07",
+          "checkout": "2027-08-14",
+          "rate": 628.57
+        },
+        {
+          "checkin": "2027-08-14",
+          "checkout": "2027-08-21",
+          "rate": 557.14
+        },
+        {
+          "checkin": "2027-08-21",
+          "checkout": "2027-08-28",
+          "rate": 557.14
+        },
+        {
+          "checkin": "2027-08-28",
+          "checkout": "2027-09-04",
+          "rate": 414.28
+        },
+        {
+          "checkin": "2027-09-04",
+          "checkout": "2027-09-11",
+          "rate": 414.28
+        },
+        {
+          "checkin": "2027-09-11",
+          "checkout": "2027-09-18",
+          "rate": 414.28
+        },
+        {
+          "checkin": "2027-09-18",
+          "checkout": "2027-09-25",
+          "rate": 414.28
+        },
+        {
+          "checkin": "2027-09-25",
+          "checkout": "2027-10-02",
+          "rate": 414.28
+        },
+        {
+          "checkin": "2027-10-02",
+          "checkout": "2027-10-09",
+          "rate": 271.42
+        },
+        {
+          "checkin": "2027-10-09",
+          "checkout": "2027-10-16",
+          "rate": 271.42
+        },
+        {
+          "checkin": "2027-10-16",
+          "checkout": "2027-10-23",
+          "rate": 271.42
+        },
+        {
+          "checkin": "2027-10-23",
+          "checkout": "2027-10-30",
+          "rate": 271.42
+        },
+        {
+          "checkin": "2027-10-30",
+          "checkout": "2027-11-06",
+          "rate": 271.42
+        },
+        {
+          "checkin": "2027-05-01",
+          "checkout": "2027-06-01",
+          "rate": 277.41
+        },
+        {
+          "checkin": "2027-06-01",
+          "checkout": "2027-07-01",
+          "rate": 463.33
+        },
+        {
+          "checkin": "2027-07-01",
+          "checkout": "2027-08-01",
+          "rate": 480.64
+        },
+        {
+          "checkin": "2027-08-01",
+          "checkout": "2027-09-01",
+          "rate": 448.38
+        },
+        {
+          "checkin": "2027-09-01",
+          "checkout": "2027-10-01",
+          "rate": 286.66
+        },
+        {
+          "checkin": "2027-05-22",
+          "checkout": "2027-09-04",
+          "rate": 376.19
+        },
+        {
+          "checkin": "2027-05-22",
+          "checkout": "2027-07-10",
+          "rate": 397.95
+        },
+        {
+          "checkin": "2027-07-10",
+          "checkout": "2027-09-04",
+          "rate": 480.35
+        }
+      ],
+      "amenities": [
+        "2 Queen Bed(s)",
+        "1 Double Bed(s)",
+        "2 Single Bed(s)",
+        "1 Pyramid Bed(s)",
+        "Coffee Maker",
+        "BBQ Gas",
+        "No Pets Accepted",
+        "Wireless Lan",
+        "4# of Smart TVs",
+        "Beach Chairs",
+        "Beach Umbrella",
+        "Smart TV"
+      ],
+      "thumbnail": ""
     }
   ]
 }
