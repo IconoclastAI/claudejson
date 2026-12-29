@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T08:00:29.532454+00:00",
+  "generated": "2026-12-29T08:00:04.823993+00:00",
   "total": 1091,
   "properties": [
     {
@@ -106,16 +106,16 @@
         }
       ],
       "amenities": [
-        "1 Queen Bed(s)",
-        "4 Single Bed(s)",
-        "1  Sofa Bed(s)-Queen",
-        "Coffee Maker",
         "Garage",
         "Parking",
         "3 Parking Spaces",
         "Television",
         "2 TVs",
         "Cable TV",
+        "Coffee Maker",
+        "1  Sofa Bed(s)-Queen",
+        "4 Single Bed(s)",
+        "1 Queen Bed(s)",
         "No Pets Accepted",
         "Wireless Lan",
         "Keurig"
@@ -2437,15 +2437,15 @@
         }
       ],
       "amenities": [
-        "1 Queen Bed(s)",
-        "2 Single Bed(s)",
-        "1  Sofa Bed(s)-Queen",
-        "Coffee Maker",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "2 TVs",
         "Cable TV",
+        "Coffee Maker",
+        "1  Sofa Bed(s)-Queen",
+        "2 Single Bed(s)",
+        "1 Queen Bed(s)",
         "No Pets Accepted",
         "Wireless Lan"
       ],
@@ -8593,9 +8593,15 @@
       "availability": [
         {
           "checkin": "2027-06-05",
+          "checkout": "2027-07-31",
+          "status": "Available",
+          "avg_rate": 2334.37
+        },
+        {
+          "checkin": "2027-08-07",
           "checkout": "2027-09-18",
           "status": "Available",
-          "avg_rate": 2366.66
+          "avg_rate": 2350.0
         }
       ],
       "rates": [
@@ -12201,9 +12207,15 @@
       "availability": [
         {
           "checkin": "2027-06-19",
+          "checkout": "2027-07-03",
+          "status": "Available",
+          "avg_rate": 1450.0
+        },
+        {
+          "checkin": "2027-08-21",
           "checkout": "2027-09-11",
           "status": "Available",
-          "avg_rate": 1458.33
+          "avg_rate": 1366.66
         }
       ],
       "rates": [
@@ -12635,10 +12647,10 @@
           "avg_rate": 9000.0
         },
         {
-          "checkin": "2027-08-28",
+          "checkin": "2027-08-21",
           "checkout": "2027-09-11",
           "status": "Available",
-          "avg_rate": 5425.0
+          "avg_rate": 5983.33
         },
         {
           "checkin": "2027-09-25",
@@ -20190,12 +20202,6 @@
           "checkout": "2027-07-03",
           "status": "Available",
           "avg_rate": 6500.0
-        },
-        {
-          "checkin": "2027-08-14",
-          "checkout": "2027-08-21",
-          "status": "Available",
-          "avg_rate": 6700.0
         }
       ],
       "rates": [
@@ -20899,7 +20905,7 @@
         },
         {
           "checkin": "2027-07-10",
-          "checkout": "2027-07-24",
+          "checkout": "2027-07-17",
           "status": "Available",
           "avg_rate": 2200.0
         },
@@ -22664,10 +22670,10 @@
           "avg_rate": 3000.0
         },
         {
-          "checkin": "2027-09-11",
+          "checkin": "2027-09-18",
           "checkout": "2028-01-01",
           "status": "Available",
-          "avg_rate": 828.12
+          "avg_rate": 816.66
         }
       ],
       "rates": [
@@ -32840,12 +32846,6 @@
       "sleeps": "8",
       "availability": [
         {
-          "checkin": "2027-07-24",
-          "checkout": "2027-07-31",
-          "status": "Available",
-          "avg_rate": 2850.0
-        },
-        {
           "checkin": "2027-08-14",
           "checkout": "2027-09-04",
           "status": "Available",
@@ -34629,19 +34629,19 @@
         }
       ],
       "amenities": [
+        "Keurig",
+        "No Pets Accepted",
+        "Free WiFi",
         "2 Queen Bed(s)",
         "5 Single Bed(s)",
         "1  Sofa Bed(s)-Queen",
         "Coffee Maker",
+        "Wireless Lan",
         "Parking",
         "4 Parking Spaces",
         "Television",
         "5 TVs",
-        "Cable TV",
-        "No Pets Accepted",
-        "Wireless Lan",
-        "Keurig",
-        "Free WiFi"
+        "Cable TV"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1165/1165096.0.jpg"
     },
@@ -36946,9 +36946,9 @@
         },
         {
           "checkin": "2027-06-12",
-          "checkout": "2027-06-26",
+          "checkout": "2027-06-19",
           "status": "Available",
-          "avg_rate": 1875.0
+          "avg_rate": 1800.0
         },
         {
           "checkin": "2027-08-21",
@@ -43939,14 +43939,7 @@
       "baths": "2",
       "half_baths": "0",
       "sleeps": "8",
-      "availability": [
-        {
-          "checkin": "2027-06-26",
-          "checkout": "2027-07-03",
-          "status": "Available",
-          "avg_rate": 3700.0
-        }
-      ],
+      "availability": [],
       "rates": [
         {
           "checkin": "2027-06-26",
@@ -46453,9 +46446,9 @@
         },
         {
           "checkin": "2027-07-24",
-          "checkout": "2027-08-28",
+          "checkout": "2027-08-21",
           "status": "Available",
-          "avg_rate": 6960.0
+          "avg_rate": 7000.0
         },
         {
           "checkin": "2027-09-04",
@@ -46922,7 +46915,7 @@
           "avg_rate": 2580.0
         },
         {
-          "checkin": "2027-07-10",
+          "checkin": "2027-07-17",
           "checkout": "2027-07-24",
           "status": "Available",
           "avg_rate": 3500.0
@@ -51558,7 +51551,7 @@
           "rate": 471.42
         },
         {
-          "checkin": "2026-12-28",
+          "checkin": "2026-12-29",
           "checkout": "2027-01-01",
           "rate": 400.0
         }
@@ -52614,19 +52607,19 @@
         }
       ],
       "amenities": [
-        "2 King Bed(s)",
-        "2 Queen Bed(s)",
-        "4 Single Bed(s)",
-        "1  Sofa Bed(s)-Queen",
-        "2 Bunk(s)",
-        "1 Pyramid Bed(s)",
-        "Coffee Maker",
         "Garage",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "8 TVs",
         "Cable TV",
+        "Coffee Maker",
+        "1 Pyramid Bed(s)",
+        "2 Bunk(s)",
+        "1  Sofa Bed(s)-Queen",
+        "4 Single Bed(s)",
+        "2 Queen Bed(s)",
+        "2 King Bed(s)",
         "No Pets Accepted",
         "Wireless Lan"
       ],
@@ -54434,16 +54427,16 @@
         }
       ],
       "amenities": [
+        "2 Queen Bed(s)",
+        "2 Double Bed(s)",
+        "2 Single Bed(s)",
+        "2 Pyramid Bed(s)",
+        "Coffee Maker",
         "Parking",
         "1 Parking Spaces",
         "Television",
         "4 TVs",
         "Cable TV",
-        "Coffee Maker",
-        "2 Pyramid Bed(s)",
-        "2 Single Bed(s)",
-        "2 Double Bed(s)",
-        "2 Queen Bed(s)",
         "Pets Accepted",
         "Wireless Lan",
         "Pets Considered",
@@ -54586,17 +54579,17 @@
         }
       ],
       "amenities": [
-        "1 King Bed(s)",
-        "2 Queen Bed(s)",
-        "6 Single Bed(s)",
-        "2 Bunk(s)",
-        "Coffee Maker",
         "Garage",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "3 TVs",
         "Cable TV",
+        "Coffee Maker",
+        "2 Bunk(s)",
+        "6 Single Bed(s)",
+        "2 Queen Bed(s)",
+        "1 King Bed(s)",
         "No Pets Accepted",
         "Beach Badges",
         "Wireless Lan",
@@ -55360,10 +55353,10 @@
           "avg_rate": 3750.0
         },
         {
-          "checkin": "2027-08-21",
+          "checkin": "2027-08-14",
           "checkout": "2027-11-06",
           "status": "Available",
-          "avg_rate": 3181.81
+          "avg_rate": 3575.0
         }
       ],
       "rates": [
@@ -57991,10 +57984,10 @@
           "avg_rate": 6218.75
         },
         {
-          "checkin": "2027-05-29",
+          "checkin": "2027-06-05",
           "checkout": "2027-06-12",
           "status": "Available",
-          "avg_rate": 8750.0
+          "avg_rate": 9000.0
         },
         {
           "checkin": "2027-06-26",
@@ -65689,7 +65682,7 @@
       ],
       "rates": [
         {
-          "checkin": "2026-12-28",
+          "checkin": "2026-12-29",
           "checkout": "2027-01-02",
           "rate": 1350.0
         },
@@ -72206,7 +72199,7 @@
       ],
       "rates": [
         {
-          "checkin": "2026-12-28",
+          "checkin": "2026-12-29",
           "checkout": "2026-12-31",
           "rate": 350.0
         },
@@ -72542,10 +72535,10 @@
           "avg_rate": 10250.0
         },
         {
-          "checkin": "2027-07-10",
+          "checkin": "2027-07-17",
           "checkout": "2027-07-24",
           "status": "Available",
-          "avg_rate": 8266.66
+          "avg_rate": 10450.0
         },
         {
           "checkin": "2027-07-31",
@@ -79616,7 +79609,7 @@
           "avg_rate": 2875.0
         },
         {
-          "checkin": "2027-07-03",
+          "checkin": "2027-07-10",
           "checkout": "2027-07-17",
           "status": "Available",
           "avg_rate": 5900.0
@@ -84983,16 +84976,16 @@
         }
       ],
       "amenities": [
+        "2 Queen Bed(s)",
+        "2 Double Bed(s)",
+        "4 Single Bed(s)",
+        "Coffee Maker",
         "Garage",
         "Parking",
         "5 Parking Spaces",
         "Television",
         "2 TVs",
         "Cable TV",
-        "Coffee Maker",
-        "4 Single Bed(s)",
-        "2 Double Bed(s)",
-        "2 Queen Bed(s)",
         "BBQ Gas",
         "No Pets Accepted",
         "Beach Equipment",
@@ -85089,14 +85082,14 @@
         }
       ],
       "amenities": [
+        "2 Queen Bed(s)",
+        "1  Sofa Bed(s)-Queen",
+        "Coffee Maker",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "2 TVs",
         "Cable TV",
-        "Coffee Maker",
-        "1  Sofa Bed(s)-Queen",
-        "2 Queen Bed(s)",
         "No Pets Accepted",
         "Beach Badges",
         "Wireless Lan",
@@ -85469,15 +85462,15 @@
         }
       ],
       "amenities": [
+        "2 Queen Bed(s)",
+        "2 Single Bed(s)",
+        "Coffee Maker",
         "Garage",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "3 TVs",
         "Cable TV",
-        "Coffee Maker",
-        "2 Single Bed(s)",
-        "2 Queen Bed(s)",
         "No Pets Accepted",
         "Beach Equipment",
         "Wireless Lan",
@@ -90488,12 +90481,6 @@
           "avg_rate": 3400.0
         },
         {
-          "checkin": "2027-07-17",
-          "checkout": "2027-07-24",
-          "status": "Available",
-          "avg_rate": 3450.0
-        },
-        {
           "checkin": "2027-08-14",
           "checkout": "2027-09-11",
           "status": "Available",
@@ -92536,7 +92523,7 @@
         },
         {
           "checkin": "2027-06-26",
-          "checkout": "2027-09-05",
+          "checkout": "2027-09-04",
           "status": "Available",
           "avg_rate": 4536.36
         },
@@ -94602,15 +94589,15 @@
         }
       ],
       "amenities": [
+        "1 Queen Bed(s)",
+        "1 Double Bed(s)",
+        "Coffee Maker",
         "Garage",
         "Parking",
         "1 Parking Spaces",
         "Television",
         "2 TVs",
         "Cable TV",
-        "Coffee Maker",
-        "1 Double Bed(s)",
-        "1 Queen Bed(s)",
         "BBQ Gas",
         "No Pets Accepted",
         "High Speed Internet",
@@ -100212,16 +100199,16 @@
         }
       ],
       "amenities": [
-        "1 King Bed(s)",
-        "1 Queen Bed(s)",
-        "2 Double Bed(s)",
-        "2 Single Bed(s)",
-        "Coffee Maker",
         "Parking",
         "3 Parking Spaces",
         "Television",
         "3 TVs",
         "Cable TV",
+        "Coffee Maker",
+        "2 Single Bed(s)",
+        "2 Double Bed(s)",
+        "1 Queen Bed(s)",
+        "1 King Bed(s)",
         "No Pets Accepted",
         "Beach Badges",
         "Wireless Lan",
@@ -113234,14 +113221,14 @@
         }
       ],
       "amenities": [
+        "2 Queen Bed(s)",
+        "1 Futon(s)",
+        "Coffee Maker",
         "Parking",
         "1 Parking Spaces",
         "Television",
         "2 TVs",
         "Cable TV",
-        "Coffee Maker",
-        "1 Futon(s)",
-        "2 Queen Bed(s)",
         "No Pets Accepted",
         "Wireless Lan",
         "Free WiFi"
@@ -118861,15 +118848,15 @@
         }
       ],
       "amenities": [
-        "1 King Bed(s)",
-        "1 Queen Bed(s)",
-        "2 Single Bed(s)",
-        "Coffee Maker",
         "Garage",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "1 TVs",
+        "Coffee Maker",
+        "2 Single Bed(s)",
+        "1 Queen Bed(s)",
+        "1 King Bed(s)",
         "BBQ Gas",
         "Pets Accepted",
         "Wireless Lan"
@@ -121896,14 +121883,7 @@
       "baths": "2",
       "half_baths": "0",
       "sleeps": "10",
-      "availability": [
-        {
-          "checkin": "2027-07-24",
-          "checkout": "2027-07-31",
-          "status": "Available",
-          "avg_rate": 5000.0
-        }
-      ],
+      "availability": [],
       "rates": [
         {
           "checkin": "2027-07-03",
@@ -122226,12 +122206,6 @@
           "checkout": "2027-06-12",
           "status": "Available",
           "avg_rate": 3900.0
-        },
-        {
-          "checkin": "2027-06-19",
-          "checkout": "2027-06-26",
-          "status": "Available",
-          "avg_rate": 5000.0
         },
         {
           "checkin": "2027-07-10",
@@ -123644,7 +123618,7 @@
           "rate": 642.85
         },
         {
-          "checkin": "2026-12-28",
+          "checkin": "2026-12-29",
           "checkout": "2027-01-02",
           "rate": 350.0
         }
@@ -124457,12 +124431,6 @@
           "checkout": "2027-07-03",
           "status": "Available",
           "avg_rate": 5725.0
-        },
-        {
-          "checkin": "2027-08-14",
-          "checkout": "2027-08-21",
-          "status": "Available",
-          "avg_rate": 5800.0
         },
         {
           "checkin": "2027-08-28",
@@ -127641,10 +127609,10 @@
           "avg_rate": 7475.0
         },
         {
-          "checkin": "2027-08-28",
+          "checkin": "2027-09-04",
           "checkout": "2027-09-11",
           "status": "Available",
-          "avg_rate": 3975.0
+          "avg_rate": 3600.0
         },
         {
           "checkin": "2027-09-18",
@@ -128497,12 +128465,12 @@
         }
       ],
       "amenities": [
+        "2 Queen Bed(s)",
+        "4 Double Bed(s)",
+        "1 Sofa Bed(s)-Single",
         "Garage",
         "Parking",
         "2 Parking Spaces",
-        "1 Sofa Bed(s)-Single",
-        "4 Double Bed(s)",
-        "2 Queen Bed(s)",
         "No Pets Accepted"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1189/1189951.0.jpg"
@@ -132443,10 +132411,10 @@
           "avg_rate": 6500.0
         },
         {
-          "checkin": "2027-08-21",
+          "checkin": "2027-08-28",
           "checkout": "2027-09-04",
           "status": "Available",
-          "avg_rate": 5400.0
+          "avg_rate": 4300.0
         },
         {
           "checkin": "2027-09-25",
@@ -140354,16 +140322,16 @@
         }
       ],
       "amenities": [
+        "2 Queen Bed(s)",
+        "2 Single Bed(s)",
+        "1  Sofa Bed(s)-Queen",
+        "Coffee Maker",
         "Garage",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "1 TVs",
         "Cable TV",
-        "Coffee Maker",
-        "1  Sofa Bed(s)-Queen",
-        "2 Single Bed(s)",
-        "2 Queen Bed(s)",
         "No Pets Accepted",
         "Beach Equipment",
         "Wireless Lan",
@@ -142031,15 +141999,15 @@
         }
       ],
       "amenities": [
+        "2 Queen Bed(s)",
+        "1 Double Bed(s)",
+        "2 Single Bed(s)",
+        "1 Trundle(s)",
+        "Coffee Maker",
         "Garage",
         "Parking",
         "2 Parking Spaces",
         "Cable TV",
-        "Coffee Maker",
-        "1 Trundle(s)",
-        "2 Single Bed(s)",
-        "1 Double Bed(s)",
-        "2 Queen Bed(s)",
         "No Pets Accepted",
         "Beach Equipment",
         "Wireless Lan",
@@ -142074,10 +142042,10 @@
           "avg_rate": 9075.0
         },
         {
-          "checkin": "2027-08-21",
+          "checkin": "2027-09-04",
           "checkout": "2028-01-01",
           "status": "Available",
-          "avg_rate": 3543.75
+          "avg_rate": 3473.8
         }
       ],
       "rates": [
@@ -145251,10 +145219,10 @@
           "avg_rate": 3162.5
         },
         {
-          "checkin": "2027-07-24",
+          "checkin": "2027-07-31",
           "checkout": "2028-01-01",
           "status": "Available",
-          "avg_rate": 1673.65
+          "avg_rate": 1599.72
         }
       ],
       "rates": [
@@ -145557,12 +145525,6 @@
       "half_baths": "1",
       "sleeps": "16",
       "availability": [
-        {
-          "checkin": "2026-10-05",
-          "checkout": "2026-12-30",
-          "status": "Available",
-          "avg_rate": 2900.0
-        },
         {
           "checkin": "2027-01-02",
           "checkout": "2027-05-29",
@@ -147200,16 +147162,16 @@
         }
       ],
       "amenities": [
+        "1 King Bed(s)",
+        "1 Queen Bed(s)",
+        "4 Single Bed(s)",
+        "Coffee Maker",
         "Garage",
         "Parking",
         "2 Parking Spaces",
         "Television",
         "5 TVs",
         "Cable TV",
-        "Coffee Maker",
-        "4 Single Bed(s)",
-        "1 Queen Bed(s)",
-        "1 King Bed(s)",
         "No Pets Accepted",
         "Beach Equipment",
         "Wireless Lan",
@@ -152978,15 +152940,15 @@
         }
       ],
       "amenities": [
+        "1 Queen Bed(s)",
+        "1 Double Bed(s)",
+        "1 Sofa Bed(s)-Double",
+        "Coffee Maker",
         "Parking",
         "1 Parking Spaces",
         "Television",
         "2 TVs",
         "Cable TV",
-        "Coffee Maker",
-        "1 Sofa Bed(s)-Double",
-        "1 Double Bed(s)",
-        "1 Queen Bed(s)",
         "Wireless Lan"
       ],
       "thumbnail": "https://realtimerental.com/rrv10/RentalPhotos/1264/1264737.0.jpg"
@@ -155055,17 +155017,17 @@
         }
       ],
       "amenities": [
+        "1 King Bed(s)",
+        "1 Queen Bed(s)",
+        "1 Double Bed(s)",
+        "1 Single Bed(s)",
+        "1 Bunk(s)",
+        "1 Trundle(s)",
+        "Coffee Maker",
         "Parking",
         "1 Parking Spaces",
         "Television",
         "1 TVs",
-        "Coffee Maker",
-        "1 Trundle(s)",
-        "1 Bunk(s)",
-        "1 Single Bed(s)",
-        "1 Double Bed(s)",
-        "1 Queen Bed(s)",
-        "1 King Bed(s)",
         "BBQ Gas",
         "No Pets Accepted",
         "Wireless Lan",
